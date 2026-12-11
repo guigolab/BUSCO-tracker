@@ -844,3 +844,5 @@ f57306a17e48eb5f01a8ee34d4892bea	2026-11-22 12:30:53	FASTA index file /tmp/tmp.S
 f57306a17e48eb5f01a8ee34d4892bea	2026-11-22 12:44:16	FASTA index file /tmp/tmp.XrU6SXk9fP/input.fna.fai created. Warning: couldn't find fasta record for 'HAP1_SUPER_2'! Error: no genomic sequence available (check -g option!).
 55ba2b570d6d6074f158e980686ae081	2026-11-29 12:08:07	FASTA index file /tmp/tmp.o3OstjJXGb/input.fna.fai created. Warning: couldn't find fasta record for 'SUPER_21'! Error: no genomic sequence available (check -g option!).
 55ba2b570d6d6074f158e980686ae081	2026-11-29 12:19:08	FASTA index file /tmp/tmp.LxKV7Nfg9y/input.fna.fai created. Warning: couldn't find fasta record for 'SUPER_21'! Error: no genomic sequence available (check -g option!).
+4fcd1d5c6d6b492cfd20e6875fecd0d1	2026-12-06 12:12:13	URL error downloading https://ftp.ebi.ac.uk/pub/ensemblorganisms/GCA/964/417/125/1/ensembl/2026_05/geneset/genes.gff3.gz: [Errno 111] Connection refused
+4fcd1d5c6d6b492cfd20e6875fecd0d1	2026-12-06 12:15:59	URL error downloading https://ftp.ebi.ac.uk/pub/ensemblorganisms/GCA/964/417/125/1/ensembl/2026_05/geneset/genes.gff3.gz: [Errno 111] Connection refused

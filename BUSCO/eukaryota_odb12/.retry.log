@@ -1,3 +1,1 @@
 annotation_id	run_at	step
-4fcd1d5c6d6b492cfd20e6875fecd0d1	2026-12-06 12:12:13	URL error downloading https://ftp.ebi.ac.uk/pub/ensemblorganisms/GCA/964/417/125/1/ensembl/2026_05/geneset/genes.gff3.gz: [Errno 111] Connection refused
-4fcd1d5c6d6b492cfd20e6875fecd0d1	2026-12-06 12:15:59	URL error downloading https://ftp.ebi.ac.uk/pub/ensemblorganisms/GCA/964/417/125/1/ensembl/2026_05/geneset/genes.gff3.gz: [Errno 111] Connection refused
