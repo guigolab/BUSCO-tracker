@@ -5,7 +5,7 @@ See all results [here](BUSCO/eukaryota_odb12/BUSCO.tsv).
 
 ## Status
 
-**Last updated:** 2026-12-27T12:10:12Z
+**Last updated:** 2026-12-27T12:12:25Z
 
 | Metric | Count | Percentage |
 |--------|-------|------------|
