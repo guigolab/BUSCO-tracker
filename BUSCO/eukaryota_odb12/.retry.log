@@ -1,3 +1,1 @@
 annotation_id	run_at	step
-778542f70d073ebd507ffd9e40fde8fa	2026-12-27 12:09:46	FASTA index file /tmp/tmp.ILwFPpl7lI/input.fna.fai created. Warning: couldn't find fasta record for '01'! Error: no genomic sequence available (check -g option!).
-778542f70d073ebd507ffd9e40fde8fa	2026-12-27 12:11:52	FASTA index file /tmp/tmp.SESspt2Gcq/input.fna.fai created. Warning: couldn't find fasta record for '01'! Error: no genomic sequence available (check -g option!).

@@ -852,3 +852,5 @@ f57306a17e48eb5f01a8ee34d4892bea	2026-11-22 12:44:16	FASTA index file /tmp/tmp.X
 70f750826843733615fae2e7b5fb5150	2026-12-20 12:25:23	FASTA index file /tmp/tmp.B0reMFDMl1/input.fna.fai created. Warning: couldn't find fasta record for '00001'! Error: no genomic sequence available (check -g option!).
 b003fbcf98d744a14ebe147f9221f1ae	2026-12-20 12:19:53	FASTA index file /tmp/tmp.DQKJy8mlb6/input.fna.fai created. Warning: couldn't find fasta record for '000001F'! Error: no genomic sequence available (check -g option!).
 b003fbcf98d744a14ebe147f9221f1ae	2026-12-20 12:26:05	FASTA index file /tmp/tmp.OmSGo6vDpY/input.fna.fai created. Warning: couldn't find fasta record for '000001F'! Error: no genomic sequence available (check -g option!).
+778542f70d073ebd507ffd9e40fde8fa	2026-12-27 12:09:46	FASTA index file /tmp/tmp.ILwFPpl7lI/input.fna.fai created. Warning: couldn't find fasta record for '01'! Error: no genomic sequence available (check -g option!).
+778542f70d073ebd507ffd9e40fde8fa	2026-12-27 12:11:52	FASTA index file /tmp/tmp.SESspt2Gcq/input.fna.fai created. Warning: couldn't find fasta record for '01'! Error: no genomic sequence available (check -g option!).
